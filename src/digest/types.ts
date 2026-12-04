@@ -35,6 +35,8 @@ export type Night = {
   rows: DigestRow[];
   /** Lines that did not parse into a RunLine. Counted, never thrown. */
   badLines: number;
+  /** Parsed lines by status, across all jobs (the board shows these). */
+  counts: Record<RunStatus, number>;
 };
 
 /**
